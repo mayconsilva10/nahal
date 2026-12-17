@@ -55,7 +55,7 @@ fi
 COMMIT="$(git rev-parse --short HEAD)"
 
 echo "==> Gerando os arquivos visuais"
-npm ci --silent
+[ -d node_modules ] || npm ci --silent
 npm run build
 tar -czf build.tar.gz -C public build
 
