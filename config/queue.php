@@ -16,6 +16,12 @@ return [
     'default' => env('QUEUE_CONNECTION', 'database'),
 
     /*
+    | Hospedagem compartilhada: o agendador (schedule:run a cada minuto) também roda queue:work até a fila esvaziar.
+    */
+
+    'work_via_scheduler' => (bool) env('QUEUE_WORK_VIA_SCHEDULER', false),
+
+    /*
     |--------------------------------------------------------------------------
     | Queue Connections
     |--------------------------------------------------------------------------
