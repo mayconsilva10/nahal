@@ -74,7 +74,7 @@ git reset -q --hard "$COMMIT"
 composer install --no-dev --optimize-autoloader --no-interaction --quiet
 rm -rf public/build && tar -xzf build.tar.gz -C public && rm -f build.tar.gz
 php artisan migrate --force
-[ -L public/storage ] || php artisan storage:link
+[ -L public/storage ] || ln -s ../storage/app/public public/storage
 php artisan optimize:clear
 php artisan optimize
 php artisan queue:restart
