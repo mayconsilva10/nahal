@@ -11,6 +11,8 @@
 #
 # Primeira vez num ambiente novo: ./deploy.sh <ambiente> --instalar (clona o repositório e cria o .env a partir do
 # modelo; depois preencha o .env no servidor e rode o deploy normal).
+#
+# Extensão do PHP ainda desligada no servidor? IGNORE_PLATFORM_REQ=ext-sodium ./deploy.sh teste (ligue-a no hPanel).
 
 set -euo pipefail
 
@@ -30,6 +32,7 @@ set -euo pipefail
 if [ -d "$APP_DIR/.git" ]; then echo "Já instalado em $APP_DIR"; exit 0; fi
 git clone --branch "$BRANCH" "$REPO" "$APP_DIR"
 cd "$APP_DIR"
+export COMPOSER_IGNORE_PLATFORM_REQ="${IGNORE_PLATFORM_REQ:-}"
 cp .env.server.example .env
 composer install --no-dev --optimize-autoloader --no-interaction
 php artisan key:generate --force
@@ -64,6 +67,7 @@ echo "==> Atualizando o servidor para $COMMIT"
 ssh "$SSH_HOST" bash -s <<EOF
 set -euo pipefail
 cd "$APP_DIR"
+export COMPOSER_IGNORE_PLATFORM_REQ="${IGNORE_PLATFORM_REQ:-}"
 php artisan down --retry=15 || true
 git fetch -q origin "$BRANCH"
 git reset -q --hard "$COMMIT"
