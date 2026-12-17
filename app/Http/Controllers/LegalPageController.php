@@ -39,8 +39,8 @@ class LegalPageController extends Controller
             'title' => $title,
             'locale' => $locale,
             'content' => "legal.{$document}.{$locale}",
-            'updatedAt' => Carbon::parse(config('serviceflow.legal.updated_at'))->locale($locale)->isoFormat('LL'),
-            'version' => config('serviceflow.legal.version'),
+            'updatedAt' => Carbon::parse(config('nahalflow.legal.updated_at'))->locale($locale)->isoFormat('LL'),
+            'version' => config('nahalflow.legal.version'),
         ]);
     }
 }

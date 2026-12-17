@@ -1,8 +1,8 @@
-{{-- Política de privacidad en español (México, Colombia y España). Al cambiar el texto, cambie serviceflow.legal.version. --}}
-<p>Esta política explica, con palabras sencillas, qué datos guarda ServiceFlow, para qué los usa, con quién los comparte y cómo puedes pedir ver, corregir o borrar tus datos. Al final hay un apartado para cada país.</p>
+{{-- Política de privacidad en español (México, Colombia y España). Al cambiar el texto, cambie nahalflow.legal.version. --}}
+<p>Esta política explica, con palabras sencillas, qué datos guarda NahalFlow, para qué los usa, con quién los comparte y cómo puedes pedir ver, corregir o borrar tus datos. Al final hay un apartado para cada país.</p>
 
 <h2>1. Quién cuida tus datos</h2>
-<p>ServiceFlow es ofrecido por <mark>[PREENCHER: razón social]</mark>, con número de identificación fiscal <mark>[PREENCHER: CNPJ o identificación fiscal]</mark> y domicilio en <mark>[PREENCHER: domicilio completo]</mark>.</p>
+<p>NahalFlow es ofrecido por <mark>[PREENCHER: razón social]</mark>, con número de identificación fiscal <mark>[PREENCHER: CNPJ o identificación fiscal]</mark> y domicilio en <mark>[PREENCHER: domicilio completo]</mark>.</p>
 <p>Contacto de privacidad y delegado de protección de datos: <mark>[PREENCHER: nombre del responsable o delegado]</mark>, <mark>[PREENCHER: correo de privacidad]</mark>.</p>
 
 <h2>2. Dos papeles distintos</h2>
@@ -62,7 +62,7 @@
     <li>retirar un consentimiento que hayas dado.</li>
 </ul>
 <p>Para pedirlo, escribe a <mark>[PREENCHER: correo de privacidad]</mark>. Respondemos dentro del plazo de la ley de tu país (abajo).</p>
-<p>Si eres cliente de un prestador que usa ServiceFlow, habla primero con el prestador, porque él es el responsable de tus datos. Si hace falta, ayudamos al prestador a atender tu solicitud.</p>
+<p>Si eres cliente de un prestador que usa NahalFlow, habla primero con el prestador, porque él es el responsable de tus datos. Si hace falta, ayudamos al prestador a atender tu solicitud.</p>
 
 <h2>8. Cookies</h2>
 <p>Solo usamos cookies <strong>esenciales</strong>, sin las cuales el sitio no funciona. No usamos cookies de publicidad ni de análisis de visitas.</p>
@@ -78,7 +78,7 @@
 <p>Usamos conexión protegida (HTTPS), contraseñas guardadas de forma protegida, separación de los datos de cada empresa y acceso restringido de nuestro equipo. Si ocurre un incidente que pueda ponerte en riesgo, te avisamos a ti y a la autoridad de tu país.</p>
 
 <h2>10. Menores de edad</h2>
-<p>ServiceFlow es para empresas y profesionales mayores de 18 años. No creamos cuentas para menores de edad.</p>
+<p>NahalFlow es para empresas y profesionales mayores de 18 años. No creamos cuentas para menores de edad.</p>
 
 <h2>11. Cambios en esta política</h2>
 <p>Si cambiamos algo importante, te avisamos por correo o dentro del sistema antes de que el cambio entre en vigor. La fecha de la última actualización está arriba de esta página.</p>

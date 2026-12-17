@@ -10,7 +10,7 @@ use Illuminate\Support\Carbon;
 use Illuminate\Support\Str;
 
 /**
- * Idiomas e países atendidos (definidos em `config/serviceflow.php`).
+ * Idiomas e países atendidos (definidos em `config/nahalflow.php`).
  */
 class Localization
 {
@@ -19,12 +19,12 @@ class Localization
      */
     public static function locales(): array
     {
-        return config('serviceflow.locales');
+        return config('nahalflow.locales');
     }
 
     public static function defaultLocale(): string
     {
-        return config('serviceflow.default_locale');
+        return config('nahalflow.default_locale');
     }
 
     /**
@@ -126,12 +126,12 @@ class Localization
      */
     public static function countries(): array
     {
-        return config('serviceflow.countries');
+        return config('nahalflow.countries');
     }
 
     public static function defaultCountry(): string
     {
-        return config('serviceflow.default_country');
+        return config('nahalflow.default_country');
     }
 
     /**

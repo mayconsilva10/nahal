@@ -22,7 +22,7 @@ class InterviewTest extends TestCase
     {
         $this->get(route('entrevista'))
             ->assertOk()
-            ->assertSee('<title>Entrevista · ServiceFlow</title>', false)
+            ->assertSee('<title>Entrevista · NahalFlow</title>', false)
             ->assertSee('Vamos conhecer seu negócio?')
             ->assertSee('Vou conhecer um pouco sobre seu negócio')
             ->assertSee('Toque para começar')

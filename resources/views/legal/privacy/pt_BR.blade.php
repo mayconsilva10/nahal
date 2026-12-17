@@ -1,8 +1,8 @@
-{{-- Política de privacidade em português (Brasil — LGPD). Ao mudar o texto, troque serviceflow.legal.version. --}}
-<p>Esta política explica, em palavras simples, quais dados o ServiceFlow guarda, para que usa, com quem divide e como você pode pedir para ver, corrigir ou apagar os seus dados.</p>
+{{-- Política de privacidade em português (Brasil — LGPD). Ao mudar o texto, troque nahalflow.legal.version. --}}
+<p>Esta política explica, em palavras simples, quais dados o NahalFlow guarda, para que usa, com quem divide e como você pode pedir para ver, corrigir ou apagar os seus dados.</p>
 
 <h2>1. Quem cuida dos seus dados</h2>
-<p>O ServiceFlow é oferecido por <mark>[PREENCHER: razão social]</mark>, CNPJ <mark>[PREENCHER: CNPJ]</mark>, com endereço em <mark>[PREENCHER: endereço completo]</mark>.</p>
+<p>O NahalFlow é oferecido por <mark>[PREENCHER: razão social]</mark>, CNPJ <mark>[PREENCHER: CNPJ]</mark>, com endereço em <mark>[PREENCHER: endereço completo]</mark>.</p>
 <p>Encarregado de proteção de dados (LGPD): <mark>[PREENCHER: nome do encarregado]</mark>. Contato: <mark>[PREENCHER: e-mail de privacidade]</mark>.</p>
 
 <h2>2. Dois papéis diferentes</h2>
@@ -63,7 +63,7 @@
     <li>reclamar na Autoridade Nacional de Proteção de Dados (ANPD).</li>
 </ul>
 <p>Para pedir, escreva para <mark>[PREENCHER: e-mail de privacidade]</mark>. Respondemos em até 15 dias.</p>
-<p>Se você é cliente de um prestador que usa o ServiceFlow, fale primeiro com o prestador, porque ele é o responsável pelos seus dados. Se precisar, nós ajudamos o prestador a atender o seu pedido.</p>
+<p>Se você é cliente de um prestador que usa o NahalFlow, fale primeiro com o prestador, porque ele é o responsável pelos seus dados. Se precisar, nós ajudamos o prestador a atender o seu pedido.</p>
 
 <h2>8. Cookies</h2>
 <p>Usamos só cookies <strong>essenciais</strong>, sem os quais o site não funciona. Não usamos cookies de propaganda nem de análise de visitas.</p>
@@ -79,7 +79,7 @@
 <p>Usamos conexão protegida (HTTPS), senhas guardadas de forma protegida, separação dos dados de cada empresa e acesso restrito da nossa equipe. Se acontecer um incidente que possa trazer risco a você, avisamos você e a ANPD.</p>
 
 <h2>10. Crianças</h2>
-<p>O ServiceFlow é para empresas e profissionais maiores de 18 anos. Não criamos contas para menores de idade.</p>
+<p>O NahalFlow é para empresas e profissionais maiores de 18 anos. Não criamos contas para menores de idade.</p>
 
 <h2>11. Mudanças nesta política</h2>
 <p>Se mudarmos algo importante, avisamos por e-mail ou dentro do sistema antes de a mudança valer. A data da última atualização fica no topo desta página.</p>

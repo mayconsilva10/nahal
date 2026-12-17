@@ -26,7 +26,7 @@ class FacebookAndAppleSignInTest extends TestCase
             'services.google.client_secret' => 'google-client-secret',
             'services.facebook.client_id' => 'facebook-client-id',
             'services.facebook.client_secret' => 'facebook-client-secret',
-            'services.apple.client_id' => 'br.com.serviceflow.web',
+            'services.apple.client_id' => 'br.com.nahalflow.web',
             'services.apple.client_secret' => null,
             'services.apple.team_id' => 'TEAM123456',
             'services.apple.key_id' => 'KEY1234567',

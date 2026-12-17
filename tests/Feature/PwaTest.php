@@ -38,7 +38,7 @@ class PwaTest extends TestCase
         $manifest = json_decode((string) file_get_contents(public_path('manifest.webmanifest')), true);
 
         $this->assertIsArray($manifest, 'O manifest deve ser um JSON válido.');
-        $this->assertSame('ServiceFlow', $manifest['name']);
+        $this->assertSame('NahalFlow', $manifest['name']);
         $this->assertSame('standalone', $manifest['display']);
         $this->assertSame('/inicio', $manifest['start_url']);
         $this->assertSame('/', $manifest['scope']);

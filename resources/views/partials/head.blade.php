@@ -4,15 +4,15 @@
 <meta name="csrf-token" content="{{ csrf_token() }}">
 <meta name="description" content="{{ $description ?? __('Seu assistente para atender clientes, fazer orçamentos e organizar os serviços do dia.') }}">
 
-<title>{{ filled($title ?? null) ? __($title).' · ' : '' }}ServiceFlow</title>
+<title>{{ filled($title ?? null) ? __($title).' · ' : '' }}NahalFlow</title>
 
 {{-- PWA: instalação na tela inicial --}}
 <link rel="manifest" href="{{ asset('manifest.webmanifest') }}">
 <link rel="icon" href="{{ asset('favicon.ico') }}" sizes="32x32">
 <link rel="icon" href="{{ asset('icons/icon.svg') }}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{{ asset('icons/apple-touch-icon.png') }}">
-<meta name="application-name" content="ServiceFlow">
-<meta name="apple-mobile-web-app-title" content="ServiceFlow">
+<meta name="application-name" content="NahalFlow">
+<meta name="apple-mobile-web-app-title" content="NahalFlow">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">

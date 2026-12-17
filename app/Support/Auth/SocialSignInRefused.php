@@ -20,7 +20,7 @@ class SocialSignInRefused extends RuntimeException
     {
         $label = SocialProviders::label($provider);
 
-        return new self(__('Esta conta :provider já é usada por outra conta do ServiceFlow. Entre com ela ou use outra conta :provider.', ['provider' => $label]));
+        return new self(__('Esta conta :provider já é usada por outra conta do NahalFlow. Entre com ela ou use outra conta :provider.', ['provider' => $label]));
     }
 
     public static function alreadyLinked(string $provider): self

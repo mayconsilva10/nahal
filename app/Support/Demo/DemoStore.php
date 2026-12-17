@@ -12,7 +12,7 @@ use Illuminate\Contracts\Session\Session;
  */
 class DemoStore
 {
-    private const SESSION_PREFIX = 'serviceflow_demo';
+    private const SESSION_PREFIX = 'nahalflow_demo';
 
     public function __construct(private Session $session) {}
 

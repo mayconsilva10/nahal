@@ -12,7 +12,7 @@
 @custom-variant sidebar-collapsed (:where(.sidebar-collapsed) &);
 
 /*
- * Tokens do ServiceFlow (documento de visão §6).
+ * Tokens do NahalFlow (documento de visão §6).
  * A cor de marca/ações primárias fica em um único token: --color-brand.
  */
 @theme {

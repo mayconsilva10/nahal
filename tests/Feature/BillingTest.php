@@ -83,7 +83,7 @@ class BillingTest extends TestCase
         foreach ($expected as $country => [$currency, $amount, $stripePrice, $formatted]) {
             $organization = Organization::factory()->create([
                 'country' => $country,
-                'currency' => config("serviceflow.countries.{$country}.currency"),
+                'currency' => config("nahalflow.countries.{$country}.currency"),
             ]);
 
             $this->assertSame($currency, Plan::currencyFor($organization), $country);

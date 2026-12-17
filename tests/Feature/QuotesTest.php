@@ -24,7 +24,7 @@ class QuotesTest extends TestCase
     {
         $this->get(route('orcamentos.index'))
             ->assertOk()
-            ->assertSee('<title>Orçamentos · ServiceFlow</title>', false)
+            ->assertSee('<title>Orçamentos · NahalFlow</title>', false)
             ->assertSee('R$ 1.840,00 em aberto')
             ->assertSee('Carlos Souza')
             ->assertSee('R$ 530,00')
@@ -252,7 +252,7 @@ class QuotesTest extends TestCase
     {
         $this->get(route('orcamentos.show', 1))
             ->assertOk()
-            ->assertSee('<title>Orçamento de Carlos Souza · ServiceFlow</title>', false)
+            ->assertSee('<title>Orçamento de Carlos Souza · NahalFlow</title>', false)
             ->assertSee('Cliente')
             ->assertSee('Carlos Souza')
             ->assertSee('Itens do orçamento')

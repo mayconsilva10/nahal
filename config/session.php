@@ -16,7 +16,7 @@ return [
     | Supported: "file", "cookie", "database", "apc",
     |            "memcached", "redis", "dynamodb", "array"
     |
-    | Fase de interface do ServiceFlow: não há banco de dados. Drivers que
+    | Fase de interface do NahalFlow: não há banco de dados. Drivers que
     | dependem de infraestrutura (como "database") são trocados por "file".
     | Remover esta restrição quando o banco de dados for introduzido.
     |

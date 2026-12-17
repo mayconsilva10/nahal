@@ -12,7 +12,7 @@ use Illuminate\Support\Str;
 use Laravel\Socialite\Contracts\User as ProviderUser;
 
 /**
- * Acha (ou cria) o usuário do ServiceFlow a partir da conta do Google, Facebook ou Apple:
+ * Acha (ou cria) o usuário do NahalFlow a partir da conta do Google, Facebook ou Apple:
  *
  * 1. conta do provedor já ligada → o mesmo usuário;
  * 2. e-mail **verificado pelo provedor** igual ao de um usuário → liga a conta a ele;

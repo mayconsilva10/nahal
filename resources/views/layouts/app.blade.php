@@ -34,7 +34,7 @@
         data-sidebar
     >
         <div class="flex h-20 items-center justify-between gap-2 pr-3 pl-6 lg:sidebar-collapsed:h-auto lg:sidebar-collapsed:flex-col lg:sidebar-collapsed:justify-center lg:sidebar-collapsed:gap-3 lg:sidebar-collapsed:px-0 lg:sidebar-collapsed:py-4">
-            <a href="{{ route('inicio') }}" aria-label="ServiceFlow - {{ __('Início') }}">
+            <a href="{{ route('inicio') }}" aria-label="NahalFlow - {{ __('Início') }}">
                 <span class="lg:sidebar-collapsed:hidden"><x-logo /></span>
                 <span class="hidden lg:sidebar-collapsed:block"><x-logo :show-name="false" /></span>
             </a>

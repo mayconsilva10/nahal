@@ -63,7 +63,7 @@ class AppServiceProvider extends ServiceProvider
      */
     public function register(): void
     {
-        // As rotas do Stripe ficam em routes/web.php: o webhook usa o StripeWebhookController do ServiceFlow.
+        // As rotas do Stripe ficam em routes/web.php: o webhook usa o StripeWebhookController do NahalFlow.
         Cashier::ignoreRoutes();
 
         $this->app->bind(AiProvider::class, fn (): AiProvider => match (config('services.ai.provider')) {

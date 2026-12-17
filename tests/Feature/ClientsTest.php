@@ -23,7 +23,7 @@ class ClientsTest extends TestCase
     {
         $this->get(route('clientes.index'))
             ->assertOk()
-            ->assertSee('<title>Clientes · ServiceFlow</title>', false)
+            ->assertSee('<title>Clientes · NahalFlow</title>', false)
             ->assertSee('7 clientes')
             ->assertSeeInOrder(['Carlos Souza', 'Fernanda Lima', 'Patrícia Rocha', 'Roberto Alves', 'Juliana Mendes', 'Marcos Silva', 'Antônio Ferreira'])
             ->assertSee('(19) 99812-3344')
@@ -86,7 +86,7 @@ class ClientsTest extends TestCase
     {
         $this->get(route('clientes.show', 2))
             ->assertOk()
-            ->assertSee('<title>Fernanda Lima · ServiceFlow</title>', false)
+            ->assertSee('<title>Fernanda Lima · NahalFlow</title>', false)
             ->assertSee('(19) 99734-5566')
             ->assertSee('fernanda.lima@email.com')
             ->assertSee('Av. Brasil, 560 - Guanabara - Campinas - SP')
@@ -195,7 +195,7 @@ class ClientsTest extends TestCase
     {
         $this->get(route('clientes.create', ['nome' => 'Lucas Prado', 'telefone' => '(19) 99000-1122']))
             ->assertOk()
-            ->assertSee('<title>Novo cliente · ServiceFlow</title>', false)
+            ->assertSee('<title>Novo cliente · NahalFlow</title>', false)
             ->assertSee('Lucas Prado')
             ->assertSee('(19) 99000-1122');
     }
@@ -204,7 +204,7 @@ class ClientsTest extends TestCase
     {
         $this->get(route('clientes.edit', 3))
             ->assertOk()
-            ->assertSee('<title>Editar cliente · ServiceFlow</title>', false)
+            ->assertSee('<title>Editar cliente · NahalFlow</title>', false)
             ->assertSee('Roberto Alves');
 
         Livewire::test('pages::clients.form', ['client' => 3])

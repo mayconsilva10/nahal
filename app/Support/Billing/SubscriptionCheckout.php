@@ -17,7 +17,7 @@ class SubscriptionCheckout
     public const SUBSCRIPTION = 'default';
 
     /**
-     * Idiomas da tela do Stripe por idioma do ServiceFlow (o resto fica em "auto").
+     * Idiomas da tela do Stripe por idioma do NahalFlow (o resto fica em "auto").
      *
      * @var array<string, string>
      */

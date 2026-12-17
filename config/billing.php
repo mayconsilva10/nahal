@@ -4,10 +4,10 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Plano do ServiceFlow
+    | Plano do NahalFlow
     |--------------------------------------------------------------------------
     |
-    | Plano único, cobrado na moeda de assinatura do país da organização (`currency` em `config/serviceflow.php`).
+    | Plano único, cobrado na moeda de assinatura do país da organização (`currency` em `config/nahalflow.php`).
     | Cada moeda tem o valor mensal exibido nas telas e o Price ID do Stripe (só no `.env`). Acrescentar uma moeda
     | (MXN, COP, ARS...) é só configuração: um item aqui e o Price ID no `.env`.
     |

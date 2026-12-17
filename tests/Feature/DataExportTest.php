@@ -60,7 +60,7 @@ class DataExportTest extends TestCase
         $response = $this->post(route('meus-dados.baixar'));
 
         $response->assertOk()
-            ->assertHeader('Content-Disposition', 'attachment; filename="serviceflow-'.now()->format('Y-m-d').'.json"')
+            ->assertHeader('Content-Disposition', 'attachment; filename="nahalflow-'.now()->format('Y-m-d').'.json"')
             ->assertJsonPath('organization.name', 'Elétrica do Zé')
             ->assertJsonPath('users.0.email', 'dono@exemplo.com')
             ->assertJsonCount(0, 'quotes');

@@ -57,7 +57,7 @@ class TranslatedServiceScreensTest extends TestCase
             'nova ordem de serviço' => ['ordens-de-servico.create', '¿Para quién es el servicio?'],
             'agenda' => ['agenda.index', 'No hay citas hoy'],
             'horários de trabalho' => ['agenda.hours', 'Tus horarios de trabajo'],
-            'novo compromisso' => ['agenda.create', 'ServiceFlow te avisa si el horario ya está ocupado'],
+            'novo compromisso' => ['agenda.create', 'NahalFlow te avisa si el horario ya está ocupado'],
             'catálogo' => ['servicos.index', 'No hay servicios registrados'],
             'novo serviço' => ['servicos.create', 'Solo el nombre es obligatorio'],
             'novo produto' => ['servicos.produtos.create', 'Nombre y precio son obligatorios'],

@@ -33,7 +33,7 @@ class AgendaTest extends TestCase
     {
         $this->get(route('agenda.index'))
             ->assertOk()
-            ->assertSee('<title>Agenda · ServiceFlow</title>', false)
+            ->assertSee('<title>Agenda · NahalFlow</title>', false)
             ->assertSee('Hoje, 14 de dezembro')
             ->assertSeeInOrder([
                 '08:00', 'até 10:00', 'Instalação de ar-condicionado', 'Carlos Souza', 'Rua das Palmeiras, 120', 'Confirmado',

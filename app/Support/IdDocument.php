@@ -4,7 +4,7 @@ namespace App\Support;
 
 /**
  * Documento de identidade pedido na ficha de triagem, conforme o país da organização: CPF (Brasil), CURP (México),
- * cédula (Colômbia) e DNI ou NIE (Espanha). O nome vem de `config/serviceflow.php` (`id_document`); a conferência,
+ * cédula (Colômbia) e DNI ou NIE (Espanha). O nome vem de `config/nahalflow.php` (`id_document`); a conferência,
  * o formato e a máscara ficam aqui, por país.
  */
 class IdDocument

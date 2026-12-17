@@ -3,7 +3,7 @@
 namespace App\Support;
 
 /**
- * Telefones por país, pela regra simples de `config/serviceflow.php` (DDI e formatos do número nacional).
+ * Telefones por país, pela regra simples de `config/nahalflow.php` (DDI e formatos do número nacional).
  *
  * O número digitado sem "+" é nacional (sem o DDI) e ganha o DDI do país da organização; com "+" já vem completo.
  * O wa_id do WhatsApp é o número completo só com dígitos (DDI + número), como chega no webhook.

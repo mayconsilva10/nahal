@@ -52,7 +52,7 @@ class NavigationTest extends TestCase
         $response = $this->get(route($routeName));
 
         $response->assertOk()
-            ->assertSee('<title>'.$title.' · ServiceFlow</title>', false)
+            ->assertSee('<title>'.$title.' · NahalFlow</title>', false)
             ->assertDontSee('em construção')
             ->assertSee('Navegação principal')
             ->assertSee(route('mensagens.index'), false)
@@ -127,7 +127,7 @@ class NavigationTest extends TestCase
         $this->get(route($routeName))
             ->assertOk()
             ->assertSee($title)
-            ->assertSee('ServiceFlow')
+            ->assertSee('NahalFlow')
             ->assertDontSee('Navegação principal');
     }
 

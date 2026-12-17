@@ -33,7 +33,7 @@ class CatalogImportTest extends TestCase
 
         $this->get(route('servicos.importar'))
             ->assertOk()
-            ->assertSee('<title>Cadastrar por lista · ServiceFlow</title>', false)
+            ->assertSee('<title>Cadastrar por lista · NahalFlow</title>', false)
             ->assertSee('Toque para escolher o arquivo')
             ->assertSee('Nada é salvo sem você confirmar.');
     }

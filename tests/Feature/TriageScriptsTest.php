@@ -36,7 +36,7 @@ class TriageScriptsTest extends TestCase
     {
         $this->get(route('triagem.index'))
             ->assertOk()
-            ->assertSee('<title>Ficha de triagem · ServiceFlow</title>', false)
+            ->assertSee('<title>Ficha de triagem · NahalFlow</title>', false)
             ->assertSee('Instalação de ar-condicionado')
             ->assertSee('6 perguntas');
 

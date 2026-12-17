@@ -7,7 +7,7 @@ use App\Support\Formatter;
 use App\Support\Localization;
 
 /**
- * Plano único do ServiceFlow: preço por moeda, Price ID do Stripe, teste grátis e limite de conversas
+ * Plano único do NahalFlow: preço por moeda, Price ID do Stripe, teste grátis e limite de conversas
  * (tudo lido de `config/billing.php`).
  */
 class Plan

@@ -34,6 +34,6 @@ class TrialEndingNotification extends Notification
             ->greeting(__('Olá, :name!', ['name' => Str::before((string) $notifiable->name, ' ')]))
             ->line(trans_choice('Falta :count dia. Gostou?|Faltam :count dias. Gostou?', $this->daysLeft))
             ->line(__('Continue por :price/mês.', ['price' => Plan::formattedPriceFor($this->organization)]))
-            ->action(__('Abrir o ServiceFlow'), route('inicio'));
+            ->action(__('Abrir o NahalFlow'), route('inicio'));
     }
 }

@@ -7,7 +7,7 @@ use App\Models\Organization;
 use Illuminate\Support\Arr;
 
 /**
- * "Baixar meus dados" (LGPD art. 18 / RGPD art. 15 e 20): reúne tudo o que o ServiceFlow guarda da organização
+ * "Baixar meus dados" (LGPD art. 18 / RGPD art. 15 e 20): reúne tudo o que o NahalFlow guarda da organização
  * em um arquivo simples (JSON). Só dados da própria organização; senhas, tokens e segredos nunca entram.
  */
 class OrganizationDataExport
@@ -50,7 +50,7 @@ class OrganizationDataExport
 
     public function fileName(): string
     {
-        return 'serviceflow-'.now()->format('Y-m-d').'.json';
+        return 'nahalflow-'.now()->format('Y-m-d').'.json';
     }
 
     /**

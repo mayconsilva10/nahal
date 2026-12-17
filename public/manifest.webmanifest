@@ -1,6 +1,6 @@
 {
-    "name": "ServiceFlow",
-    "short_name": "ServiceFlow",
+    "name": "NahalFlow",
+    "short_name": "NahalFlow",
     "description": "Seu assistente para atender clientes, fazer orçamentos e organizar os serviços do dia.",
     "lang": "pt-BR",
     "dir": "ltr",

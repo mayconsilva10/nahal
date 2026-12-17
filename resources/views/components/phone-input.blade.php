@@ -1,5 +1,5 @@
 {{--
-    Campo de WhatsApp no formato do país: máscara e exemplo vêm de `config/serviceflow.php` (ver App\Support\Phone).
+    Campo de WhatsApp no formato do país: máscara e exemplo vêm de `config/nahalflow.php` (ver App\Support\Phone).
     - country: país fixo (sem ele, o da organização atual).
     - country-model: propriedade do Livewire com o país escolhido na mesma tela; a máscara e o exemplo acompanham a escolha.
     - international: aceita também o número completo começando com "+" (cliente de outro país).

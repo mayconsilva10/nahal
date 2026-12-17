@@ -28,7 +28,7 @@ class HomeDashboardTest extends TestCase
     {
         $this->get(route('inicio'))
             ->assertOk()
-            ->assertSee('<title>Início · ServiceFlow</title>', false)
+            ->assertSee('<title>Início · NahalFlow</title>', false)
             ->assertSee('Bom dia, Maycon!')
             ->assertSee('Aqui está o resumo do seu negócio.')
             ->assertSeeInOrder(['3', 'Conversas hoje', '+3 novas'])

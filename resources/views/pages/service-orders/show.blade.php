@@ -310,7 +310,7 @@ new class extends Component
     }
 
     /**
-     * Conversa com o cliente no ServiceFlow (para avisar sobre o serviço sem sair do app).
+     * Conversa com o cliente no NahalFlow (para avisar sobre o serviço sem sair do app).
      *
      * @return array{id: int}|null
      */

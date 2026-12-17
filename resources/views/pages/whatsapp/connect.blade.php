@@ -177,7 +177,7 @@ new #[Title('Conectar WhatsApp')] class extends Component
      */
     private function redirectAfterConnecting(array $warnings): void
     {
-        session()->flash('whatsapp_notice', __('WhatsApp conectado! As mensagens dos seus clientes já chegam no ServiceFlow.'));
+        session()->flash('whatsapp_notice', __('WhatsApp conectado! As mensagens dos seus clientes já chegam no NahalFlow.'));
         session()->flash('whatsapp_warnings', $warnings);
         $this->redirectRoute('whatsapp.conexao', navigate: true);
     }
@@ -278,7 +278,7 @@ new #[Title('Conectar WhatsApp')] class extends Component
         <x-modal
             name="desconectar-whatsapp"
             :title="__('Desconectar o WhatsApp?')"
-            :description="__('As novas mensagens deixam de chegar no ServiceFlow e você não poderá responder por aqui. As conversas já recebidas continuam guardadas.')"
+            :description="__('As novas mensagens deixam de chegar no NahalFlow e você não poderá responder por aqui. As conversas já recebidas continuam guardadas.')"
             :confirm-label="__('Desconectar')"
             confirm-action="disconnect"
             variant="danger"
@@ -294,7 +294,7 @@ new #[Title('Conectar WhatsApp')] class extends Component
                     </span>
                     <h2 id="titulo-conectar" class="mt-4 text-xl font-bold lg:text-2xl">{{ __('Conecte o WhatsApp do seu negócio') }}</h2>
                     <p class="mt-2 max-w-lg text-sm text-white/80">
-                        {{ __('É por ele que seus clientes chegam. Com o número conectado, as conversas aparecem no ServiceFlow, o assistente sugere as respostas e você envia orçamentos sem trocar de aplicativo.') }}
+                        {{ __('É por ele que seus clientes chegam. Com o número conectado, as conversas aparecem no NahalFlow, o assistente sugere as respostas e você envia orçamentos sem trocar de aplicativo.') }}
                     </p>
 
                     <div
@@ -418,7 +418,7 @@ new #[Title('Conectar WhatsApp')] class extends Component
                     <h2 class="font-semibold text-ink">{{ __('Antes de começar') }}</h2>
                     <p class="flex gap-2 text-ink/80"><x-icon name="phone" class="mt-0.5 size-4 shrink-0 text-muted" /> {{ __('Tenha em mãos o celular do número que vai atender, para receber o código de confirmação.') }}</p>
                     <p class="flex gap-2 text-ink/80"><x-icon name="whatsapp" class="mt-0.5 size-4 shrink-0 text-muted" /> {{ __('Usa o WhatsApp Business? Pode continuar usando: o número segue no seu celular e as conversas também aparecem aqui. Só confira se o aplicativo está atualizado.') }}</p>
-                    <p class="flex gap-2 text-ink/80"><x-icon name="lock" class="mt-0.5 size-4 shrink-0 text-muted" /> {{ __('O ServiceFlow nunca vê sua senha do Facebook: você só autoriza o acesso às mensagens do número.') }}</p>
+                    <p class="flex gap-2 text-ink/80"><x-icon name="lock" class="mt-0.5 size-4 shrink-0 text-muted" /> {{ __('O NahalFlow nunca vê sua senha do Facebook: você só autoriza o acesso às mensagens do número.') }}</p>
                 </x-card>
 
                 {{-- Suporte/testes: dados da Cloud API copiados do painel da Meta (WHATSAPP_MANUAL_CONNECTION) --}}

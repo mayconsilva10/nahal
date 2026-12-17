@@ -20,7 +20,7 @@ class CatalogTest extends TestCase
     {
         $this->get(route('servicos.index'))
             ->assertOk()
-            ->assertSee('<title>Produtos e Serviços · ServiceFlow</title>', false)
+            ->assertSee('<title>Produtos e Serviços · NahalFlow</title>', false)
             ->assertSeeInOrder(['Serviços', '12', 'Produtos', '5'])
             ->assertSee('Instalação de ar-condicionado')
             ->assertSee('A partir de R$ 450,00')

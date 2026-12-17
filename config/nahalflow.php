@@ -30,7 +30,7 @@ return [
     | que tiver o tamanho do número é usado para exibir (ver `App\Support\Phone`). Opcionais: `phone_ninth_digit` (Brasil:
     | celular vale com e sem o nono dígito) e `phone_legacy_prefix` (México: o WhatsApp pode trazer o "1" antigo).
     | Acrescentar um país é só configuração (e a bandeira em `components/flag.blade.php`).
-    | `currency` é a moeda da assinatura do ServiceFlow; `local_currency` e `money_decimals` são a moeda e as casas
+    | `currency` é a moeda da assinatura do NahalFlow; `local_currency` e `money_decimals` são a moeda e as casas
     | decimais dos valores que o prestador cobra dos clientes dele (orçamentos, financeiro, catálogo).
     |
     */

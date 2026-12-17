@@ -3,7 +3,7 @@
 namespace App\Support\Auth;
 
 /**
- * Provedores de login social que o ServiceFlow conhece. Um provedor só aparece (botão e rota)
+ * Provedores de login social que o NahalFlow conhece. Um provedor só aparece (botão e rota)
  * quando as credenciais dele estão no `.env` (`config/services.php`).
  */
 class SocialProviders

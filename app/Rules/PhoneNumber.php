@@ -9,7 +9,7 @@ use Illuminate\Contracts\Validation\ValidationRule;
 use Illuminate\Translation\PotentiallyTranslatedString;
 
 /**
- * Telefone no formato do país (tamanhos de `config/serviceflow.php`). Sem país, vale o da organização atual.
+ * Telefone no formato do país (tamanhos de `config/nahalflow.php`). Sem país, vale o da organização atual.
  * Com `$allowInternational`, aceita também o número completo com "+" (cliente de outro país). Com `$anyCountry`
  * (país ainda não escolhido), aceita o formato de qualquer país atendido.
  */

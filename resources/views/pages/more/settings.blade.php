@@ -90,7 +90,7 @@ new #[Title('Configurações')] class extends Component
         Auth::guard('web')->logout();
         session()->invalidate();
         session()->regenerateToken();
-        session()->flash('status', __('Sua conta foi apagada. Obrigado por ter usado o ServiceFlow.'));
+        session()->flash('status', __('Sua conta foi apagada. Obrigado por ter usado o NahalFlow.'));
 
         $this->redirectRoute('entrar');
     }
@@ -170,7 +170,7 @@ new #[Title('Configurações')] class extends Component
         <section class="mt-6" aria-labelledby="seus-dados" data-privacy-section>
             <h2 id="seus-dados" class="mb-2 text-sm font-semibold text-muted">{{ __('Seus dados') }}</h2>
             <x-card class="flex flex-col gap-3">
-                <p class="text-sm text-ink">{{ __('Baixe uma cópia de tudo o que o ServiceFlow guarda do seu negócio: clientes, conversas, orçamentos, agenda e dinheiro.') }}</p>
+                <p class="text-sm text-ink">{{ __('Baixe uma cópia de tudo o que o NahalFlow guarda do seu negócio: clientes, conversas, orçamentos, agenda e dinheiro.') }}</p>
                 <form method="POST" action="{{ route('meus-dados.baixar') }}" data-privacy-action="export">
                     @csrf
                     <x-button type="submit" variant="secondary" icon="arrow-down-tray" block>{{ __('Baixar meus dados') }}</x-button>
@@ -180,7 +180,7 @@ new #[Title('Configurações')] class extends Component
                 @if (session('deletion_failed'))
                     <p class="rounded-card bg-danger-soft p-3 text-sm font-semibold text-ink" role="alert">{{ session('deletion_failed') }}</p>
                 @endif
-                <p class="text-sm text-ink">{{ __('Não quer mais usar o ServiceFlow? Você pode apagar sua conta e tudo o que é do seu negócio.') }}</p>
+                <p class="text-sm text-ink">{{ __('Não quer mais usar o NahalFlow? Você pode apagar sua conta e tudo o que é do seu negócio.') }}</p>
                 <x-button variant="danger" icon="trash" x-on:click="$dispatch('open-modal', 'apagar-conta')" block>{{ __('Apagar minha conta') }}</x-button>
             </x-card>
         </section>

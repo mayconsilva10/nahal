@@ -81,7 +81,7 @@ class MessageSender
     }
 
     /**
-     * Envia um template de `serviceflow.whatsapp_templates` no idioma do assistente da organização. Não depende da
+     * Envia um template de `nahalflow.whatsapp_templates` no idioma do assistente da organização. Não depende da
      * janela de 24 h. Cada template enviado é anotado em `usage_events`, porque a Meta cobra por ele.
      *
      * @param  list<string>  $parameters  Valores de {{1}}, {{2}}... do texto, na ordem.
@@ -90,7 +90,7 @@ class MessageSender
      */
     public function sendTemplate(Conversation $conversation, string $template, array $parameters = []): Message
     {
-        $texts = config("serviceflow.whatsapp_templates.{$template}");
+        $texts = config("nahalflow.whatsapp_templates.{$template}");
 
         if (! is_array($texts)) {
             throw new InvalidArgumentException("Template do WhatsApp desconhecido: {$template}.");
@@ -118,7 +118,7 @@ class MessageSender
                 $account->access_token,
                 $conversation->contact->wa_id,
                 $template,
-                config("serviceflow.whatsapp_template_languages.{$locale}", $locale),
+                config("nahalflow.whatsapp_template_languages.{$locale}", $locale),
                 array_values($parameters),
             );
         } catch (WhatsAppRequestFailed $exception) {

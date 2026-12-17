@@ -6,8 +6,8 @@
         <path d="M18.5 5 8 18h7l-2 9 11-14h-7.5l2-8Z" @class(['fill-brand' => $inverted, 'fill-white' => ! $inverted]) />
     </svg>
     @if ($showName)
-        <span @class(['text-lg font-bold tracking-tight', 'text-white' => $inverted, 'text-brand' => ! $inverted])>ServiceFlow</span>
+        <span @class(['text-lg font-bold tracking-tight', 'text-white' => $inverted, 'text-brand' => ! $inverted])>NahalFlow</span>
     @else
-        <span class="sr-only">ServiceFlow</span>
+        <span class="sr-only">NahalFlow</span>
     @endif
 </span>

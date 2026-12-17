@@ -27,7 +27,7 @@ class Formatter
     }
 
     /**
-     * Preço da assinatura do ServiceFlow em uma moeda qualquer (não a moeda local), nos números do país:
+     * Preço da assinatura do NahalFlow em uma moeda qualquer (não a moeda local), nos números do país:
      * 69 BRL => "R$ 69" (Brasil), 14 USD => "USD 14" (México), 14 EUR => "14 €" (Espanha). Sem centavos quando inteiro.
      */
     public static function subscriptionPrice(int|float $amount, string $currency, ?string $country = null): string

@@ -13,7 +13,7 @@ use Illuminate\Notifications\Notifiable;
 use Illuminate\Support\Carbon;
 
 /**
- * Pessoa que entra no ServiceFlow. Pertence a uma organização (o negócio) e só vê os dados dela.
+ * Pessoa que entra no NahalFlow. Pertence a uma organização (o negócio) e só vê os dados dela.
  * A senha é opcional: quem entra só com Google, Facebook ou Apple não tem senha.
  */
 class User extends Authenticatable implements HasLocalePreference
@@ -72,7 +72,7 @@ class User extends Authenticatable implements HasLocalePreference
     {
         return [
             'terms_accepted_at' => now(),
-            'terms_version' => (string) config('serviceflow.legal.version'),
+            'terms_version' => (string) config('nahalflow.legal.version'),
         ];
     }
 

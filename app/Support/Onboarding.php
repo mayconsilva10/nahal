@@ -32,9 +32,9 @@ class Onboarding
     public static function slides(): array
     {
         return [
-            ['title' => __('Seu trabalho organizado. Sem complicação.'), 'description' => __('Seu negócio começa no WhatsApp. Sua gestão acontece no ServiceFlow.')],
+            ['title' => __('Seu trabalho organizado. Sem complicação.'), 'description' => __('Seu negócio começa no WhatsApp. Sua gestão acontece no NahalFlow.')],
             ['title' => __('Responda clientes mais rápido.'), 'description' => __('O assistente lê as conversas e sugere a resposta. Você decide o que enviar.')],
-            ['title' => __('Fale em vez de digitar.'), 'description' => __('Conte como você trabalha por áudio e o ServiceFlow aprende com você.')],
+            ['title' => __('Fale em vez de digitar.'), 'description' => __('Conte como você trabalha por áudio e o NahalFlow aprende com você.')],
         ];
     }
 

@@ -36,7 +36,7 @@ class MoreTest extends TestCase
 
         $this->get(route($routeName))
             ->assertOk()
-            ->assertSee('<title>'.$title.' · ServiceFlow</title>', false);
+            ->assertSee('<title>'.$title.' · NahalFlow</title>', false);
     }
 
     public function test_more_lists_every_area(): void

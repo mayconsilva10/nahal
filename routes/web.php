@@ -29,7 +29,7 @@ use Laravel\Cashier\Http\Controllers\PaymentController;
 
 /*
 |--------------------------------------------------------------------------
-| ServiceFlow — fase de interface
+| NahalFlow — fase de interface
 |--------------------------------------------------------------------------
 |
 | Telas Livewire do aplicativo (componentes de página em resources/views/pages)

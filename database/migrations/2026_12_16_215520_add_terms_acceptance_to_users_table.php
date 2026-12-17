@@ -8,7 +8,7 @@ return new class extends Migration
 {
     /**
      * Quando o usuário aceitou os Termos de uso e a Política de privacidade, e qual versão do texto
-     * (config serviceflow.legal.version) estava em vigor.
+     * (config nahalflow.legal.version) estava em vigor.
      */
     public function up(): void
     {

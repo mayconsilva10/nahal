@@ -36,7 +36,7 @@ class ServiceOrdersTest extends TestCase
     {
         $response = $this->get(route('ordens-de-servico.index'))
             ->assertOk()
-            ->assertSee('<title>Ordens de serviço · ServiceFlow</title>', false)
+            ->assertSee('<title>Ordens de serviço · NahalFlow</title>', false)
             ->assertSee('3 serviços em aberto')
             ->assertSee(route('ordens-de-servico.show', 1), false)
             ->assertDontSee('em construção');
@@ -103,7 +103,7 @@ class ServiceOrdersTest extends TestCase
     {
         $this->get(route('ordens-de-servico.show', 1))
             ->assertOk()
-            ->assertSee('<title>Ordem de serviço #1 · ServiceFlow</title>', false)
+            ->assertSee('<title>Ordem de serviço #1 · NahalFlow</title>', false)
             ->assertSee('Em andamento')
             ->assertSee('Carlos Souza')
             ->assertSee('Instalação de ar-condicionado')

@@ -1,4 +1,4 @@
-# ServiceFlow — Documento de Visão e Escopo do Produto
+# NahalFlow — Documento de Visão e Escopo do Produto
 
 **Versão:** 1.1  
 **Data:** 13/12/2026  
@@ -8,7 +8,7 @@
 
 ## 1. Visão geral
 
-O **ServiceFlow** é um sistema de gestão simples e inteligente para prestadores de serviços autônomos e pequenas equipes.
+O **NahalFlow** é um sistema de gestão simples e inteligente para prestadores de serviços autônomos e pequenas equipes.
 
 Seu objetivo é organizar o trabalho que chega principalmente pelo WhatsApp, transformando conversas em clientes, oportunidades, orçamentos, compromissos e serviços acompanhados até a conclusão.
 
@@ -17,7 +17,7 @@ O produto não deve parecer um CRM empresarial complexo. Deve ser fácil de ente
 ### Posicionamento
 
 - **“Seu trabalho organizado. Sem complicação.”**
-- **“Seu negócio começa no WhatsApp. Sua gestão acontece no ServiceFlow.”**
+- **“Seu negócio começa no WhatsApp. Sua gestão acontece no NahalFlow.”**
 
 ### Princípio central
 
@@ -44,7 +44,7 @@ Para validação comercial, é possível começar testando o produto com dois ou
 
 ---
 
-## 3. Problema que o ServiceFlow resolve
+## 3. Problema que o NahalFlow resolve
 
 Muitos prestadores recebem pedidos pelo WhatsApp, mas têm dificuldade para:
 
@@ -57,7 +57,7 @@ Muitos prestadores recebem pedidos pelo WhatsApp, mas têm dificuldade para:
 - Manter informações de preços, serviços e regras comerciais.
 - Acompanhar o que ainda precisa ser feito.
 
-O ServiceFlow deve reduzir esse trabalho manual e centralizar as informações em um fluxo simples.
+O NahalFlow deve reduzir esse trabalho manual e centralizar as informações em um fluxo simples.
 
 ---
 
@@ -334,7 +334,7 @@ Uma página que reúna:
 
 ## 8. Entrevista inteligente por voz
 
-A entrevista por voz é uma parte importante da proposta do ServiceFlow.
+A entrevista por voz é uma parte importante da proposta do NahalFlow.
 
 ### 8.1 Objetivo
 
@@ -524,7 +524,7 @@ A possibilidade de coexistência entre o aplicativo WhatsApp Business e a Cloud 
 
 ### 10.3 Etapas gerais de configuração
 
-**Configuração da plataforma (uma única vez, feita pelo ServiceFlow):**
+**Configuração da plataforma (uma única vez, feita pelo NahalFlow):**
 
 1. Criar ou utilizar um portfólio empresarial na Meta e concluir a verificação do negócio.
 2. Criar um aplicativo do tipo Business no Meta for Developers.
@@ -533,20 +533,20 @@ A possibilidade de coexistência entre o aplicativo WhatsApp Business e a Cloud 
 5. Configurar e validar o webhook único da plataforma.
 6. Configurar o **Embedded Signup** e obter as permissões necessárias na revisão do aplicativo pela Meta (`whatsapp_business_management` e `whatsapp_business_messaging`), atuando como provedor de tecnologia.
 
-**Conexão do número de cada prestador (feita pelo próprio prestador, dentro do ServiceFlow):**
+**Conexão do número de cada prestador (feita pelo próprio prestador, dentro do NahalFlow):**
 
 1. O prestador toca em “Conectar WhatsApp”.
 2. O fluxo de **Embedded Signup** da Meta é aberto.
 3. O prestador entra com a conta Meta dele, escolhe ou cria a conta do WhatsApp Business e confirma o número.
-4. O ServiceFlow recebe o código de autorização e o troca por um token de acesso daquela conta.
-5. O ServiceFlow registra o número na organização do prestador e inscreve o aplicativo para receber os eventos daquela conta do WhatsApp Business.
+4. O NahalFlow recebe o código de autorização e o troca por um token de acesso daquela conta.
+5. O NahalFlow registra o número na organização do prestador e inscreve o aplicativo para receber os eventos daquela conta do WhatsApp Business.
 6. A tela mostra o resultado (conectado, pendente ou com erro) e, em caso de problema, o que o prestador precisa fazer.
 
 O prestador não deve precisar acessar o Meta for Developers nem copiar tokens ou identificadores manualmente.
 
 ### 10.4 Credenciais e configuração
 
-O ServiceFlow é um SaaS: cada prestador conecta o **próprio número**. Por isso, as credenciais são separadas em dois níveis.
+O NahalFlow é um SaaS: cada prestador conecta o **próprio número**. Por isso, as credenciais são separadas em dois níveis.
 
 **Nível da plataforma: variáveis de ambiente (únicas para todo o sistema)**
 
@@ -639,7 +639,7 @@ Impactos no produto:
   - Confirmação e lembrete de agendamento.
   - Aviso de serviço concluído.
   - Retomada de contato.
-- O ServiceFlow deve oferecer templates prontos e simples, em linguagem cotidiana, para o prestador usar sem precisar entender o processo da Meta. Os templates são registrados na conta do WhatsApp Business do prestador e passam por aprovação da Meta.
+- O NahalFlow deve oferecer templates prontos e simples, em linguagem cotidiana, para o prestador usar sem precisar entender o processo da Meta. Os templates são registrados na conta do WhatsApp Business do prestador e passam por aprovação da Meta.
 - Templates têm categorias (utilidade, marketing, autenticação) e podem ter custo por mensagem, conforme a tabela vigente da Meta. Esse custo deve ser considerado nos planos e limites de uso (§17).
 - O sistema deve tratar templates reprovados, pausados ou desativados pela Meta e informar o prestador de forma clara.
 
@@ -650,7 +650,7 @@ Impactos no produto:
 - **Categoria:** todos são de **utilidade**. Cada um trata de um pedido, orçamento, agendamento ou serviço específico do cliente, sem conteúdo promocional. A Meta pode reclassificar um template. Se isso acontecer, o sistema registra a nova categoria e avisa o prestador.
 - **Idioma:** `pt_BR`.
 - **Nomes:** em `snake_case`, iguais em todas as contas.
-- **Registro automático:** ao conectar o número (§10.3), o ServiceFlow cria os templates na conta do WhatsApp Business do prestador e acompanha a aprovação. O prestador não precisa fazer nada.
+- **Registro automático:** ao conectar o número (§10.3), o NahalFlow cria os templates na conta do WhatsApp Business do prestador e acompanha a aprovação. O prestador não precisa fazer nada.
 - **Texto fixo no lançamento:** o prestador não edita o texto dos templates. Isso mantém a aprovação previsível. A personalização acontece pelas variáveis.
 - **Variáveis:**
   - O texto nunca começa nem termina com uma variável, e duas variáveis nunca ficam juntas (exigência da Meta).
@@ -759,7 +759,7 @@ Mensagem recebida pelo WhatsApp
         ↓
 Contato identificado ou criado
         ↓
-Conversa organizada no ServiceFlow
+Conversa organizada no NahalFlow
         ↓
 IA identifica a necessidade
         ↓
@@ -959,7 +959,7 @@ Não confundir contexto persistente do negócio com treinamento ou fine-tuning d
 
 ## 15. Gestão do negócio — evolução futura
 
-Depois de validar o fluxo principal, o ServiceFlow poderá incorporar:
+Depois de validar o fluxo principal, o NahalFlow poderá incorporar:
 
 ### Financeiro
 
@@ -1055,7 +1055,7 @@ Produtos e empresas mencionados como referências para pesquisa de mercado inclu
 
 ## 18. Decisões já estabelecidas
 
-- O produto se chamará **ServiceFlow**.
+- O produto se chamará **NahalFlow**.
 - O público são prestadores de serviços e pequenas equipes.
 - O foco é simplicidade e facilidade de uso.
 - A conversa do WhatsApp será o principal ponto de entrada de oportunidades.
@@ -1081,7 +1081,7 @@ Produtos e empresas mencionados como referências para pesquisa de mercado inclu
 
 As questões abaixo precisam ser validadas antes ou durante o planejamento técnico:
 
-1. Nome, domínio e disponibilidade da marca ServiceFlow.
+1. Nome, domínio e disponibilidade da marca NahalFlow.
 2. País e mercado inicial de lançamento.
 3. Banco de dados definitivo.
 4. Quantidade de usuários e modelo de organizações no primeiro plano.
@@ -1120,9 +1120,9 @@ Se não ajudar diretamente um desses objetivos, deve ser avaliada para uma etapa
 
 ## 21. Resumo executivo
 
-O ServiceFlow pretende ser um assistente inteligente de negócios para prestadores de serviços.
+O NahalFlow pretende ser um assistente inteligente de negócios para prestadores de serviços.
 
-O WhatsApp recebe as oportunidades. A IA entende as mensagens e consulta o conhecimento do negócio. O ServiceFlow organiza clientes, produtos, serviços e, progressivamente, orçamentos, agenda, ordens de serviço e pagamentos.
+O WhatsApp recebe as oportunidades. A IA entende as mensagens e consulta o conhecimento do negócio. O NahalFlow organiza clientes, produtos, serviços e, progressivamente, orçamentos, agenda, ordens de serviço e pagamentos.
 
 A experiência deve ser simples o suficiente para que o prestador consiga usar o sistema sem treinamento, inclusive respondendo por voz.
 

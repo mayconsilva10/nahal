@@ -28,7 +28,7 @@ class LegalPagesTest extends TestCase
             ->assertSee('Google (Gemini)')
             ->assertSee('Stripe')
             ->assertSee('Cookies')
-            ->assertSee('Versão '.config('serviceflow.legal.version'));
+            ->assertSee('Versão '.config('nahalflow.legal.version'));
     }
 
     public function test_privacy_policy_in_spanish_has_a_section_for_each_country(): void
@@ -140,7 +140,7 @@ class LegalPagesTest extends TestCase
     public function test_creating_an_account_records_the_terms_acceptance_with_date_and_version(): void
     {
         Carbon::setTestNow('2026-12-16 10:30:00');
-        config(['serviceflow.legal.version' => '2026-12-16']);
+        config(['nahalflow.legal.version' => '2026-12-16']);
 
         Livewire::test('pages::auth.register')
             ->set('name', 'Ana Paula Costa')
@@ -176,7 +176,7 @@ class LegalPagesTest extends TestCase
     public function test_completing_the_profile_records_the_terms_acceptance(): void
     {
         Carbon::setTestNow('2026-12-16 11:00:00');
-        config(['serviceflow.legal.version' => 'v2']);
+        config(['nahalflow.legal.version' => 'v2']);
         $user = $this->userWithPendingProfile();
         $this->assertNull($user->terms_accepted_at);
 

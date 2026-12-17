@@ -25,7 +25,7 @@
         <env name="STRIPE_KEY" value=""/>
         <env name="STRIPE_SECRET" value=""/>
         <env name="ADMIN_PATH" value="painel-teste"/>
-        <env name="ADMIN_EMAILS" value="dona@serviceflow.test"/>
+        <env name="ADMIN_EMAILS" value="dona@nahalflow.test"/>
         <env name="WHATSAPP_APP_SECRET" value="test-app-secret"/>
         <env name="WHATSAPP_VERIFY_TOKEN" value="test-verify-token"/>
         <env name="WHATSAPP_GRAPH_API_VERSION" value="v23.0"/>

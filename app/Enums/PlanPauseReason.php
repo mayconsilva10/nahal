@@ -4,7 +4,7 @@ namespace App\Enums;
 
 /**
  * Por que o assistente da organização foi pausado: o teste grátis acabou sem assinatura, o pagamento foi recusado
- * ou a assinatura foi encerrada no Stripe; ou a equipe do ServiceFlow pausou pelo admin.
+ * ou a assinatura foi encerrada no Stripe; ou a equipe do NahalFlow pausou pelo admin.
  */
 enum PlanPauseReason: string
 {

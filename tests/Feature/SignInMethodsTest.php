@@ -25,7 +25,7 @@ class SignInMethodsTest extends TestCase
             'services.google.client_secret' => 'google-client-secret',
             'services.facebook.client_id' => 'facebook-client-id',
             'services.facebook.client_secret' => 'facebook-client-secret',
-            'services.apple.client_id' => 'br.com.serviceflow.web',
+            'services.apple.client_id' => 'br.com.nahalflow.web',
             'services.apple.client_secret' => null,
             'services.apple.team_id' => 'TEAM123456',
             'services.apple.key_id' => 'KEY1234567',
@@ -60,7 +60,7 @@ class SignInMethodsTest extends TestCase
 
         $this->get(route('mais.acesso'))
             ->assertOk()
-            ->assertSee('<title>Como você entra · ServiceFlow</title>', false)
+            ->assertSee('<title>Como você entra · NahalFlow</title>', false)
             ->assertSeeInOrder(['Google', 'Ligado: ana@gmail.com', 'Facebook', 'Não ligado', 'Apple', 'Não ligado'])
             ->assertSee('href="'.route('mais.acesso.ligar', 'facebook').'"', false)
             ->assertSee('href="'.route('mais.acesso.ligar', 'apple').'"', false)
@@ -110,7 +110,7 @@ class SignInMethodsTest extends TestCase
         $this->get(route('mais.acesso.ligar', 'facebook'));
         $this->get(route('entrar.social.retorno', 'facebook'))
             ->assertRedirect(route('mais.acesso'))
-            ->assertSessionHas('error', 'Esta conta Facebook já é usada por outra conta do ServiceFlow. Entre com ela ou use outra conta Facebook.');
+            ->assertSessionHas('error', 'Esta conta Facebook já é usada por outra conta do NahalFlow. Entre com ela ou use outra conta Facebook.');
 
         $this->assertAuthenticatedAs($user);
         $this->assertSame(0, $user->socialAccounts()->count());

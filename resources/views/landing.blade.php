@@ -48,7 +48,7 @@
     <link rel="alternate" hreflang="x-default" href="{{ $alternates['pt_BR'] }}">
 
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="ServiceFlow">
+    <meta property="og:site_name" content="NahalFlow">
     <meta property="og:title" content="{{ $title }}">
     <meta property="og:description" content="{{ $description }}">
     <meta property="og:url" content="{{ $alternates[$locale] }}">
@@ -225,7 +225,7 @@
                 @endforeach
             </nav>
             @include('partials.legal-links', ['legalLocale' => $locale])
-            <p class="text-xs text-muted">© {{ now()->year }} ServiceFlow</p>
+            <p class="text-xs text-muted">© {{ now()->year }} NahalFlow</p>
         </footer>
     </div>
     @livewireScripts

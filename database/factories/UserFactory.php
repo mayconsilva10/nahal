@@ -67,7 +67,7 @@ class UserFactory extends Factory
     }
 
     /**
-     * Pessoa da equipe do ServiceFlow com acesso à área administrativa.
+     * Pessoa da equipe do NahalFlow com acesso à área administrativa.
      */
     public function admin(): static
     {

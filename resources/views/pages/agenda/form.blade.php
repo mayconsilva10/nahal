@@ -435,7 +435,7 @@ new class extends Component
 <div>
     <x-page-header
         :title="$appointmentId === null ? __('Novo compromisso') : ($originalStatus === 'Cancelado' ? __('Remarcar compromisso') : __('Alterar compromisso'))"
-        :subtitle="$appointmentId === null ? __('O ServiceFlow avisa se o horário já estiver ocupado') : __('Compromisso #:id', ['id' => $appointmentId])"
+        :subtitle="$appointmentId === null ? __('O NahalFlow avisa se o horário já estiver ocupado') : __('Compromisso #:id', ['id' => $appointmentId])"
         :back="$appointmentId === null ? route('agenda.index') : route('agenda.show', $appointmentId)"
     />
 

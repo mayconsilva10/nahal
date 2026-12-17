@@ -22,7 +22,7 @@ class MessagesTest extends TestCase
     {
         $this->get(route('mensagens.index'))
             ->assertOk()
-            ->assertSee('<title>Mensagens · ServiceFlow</title>', false)
+            ->assertSee('<title>Mensagens · NahalFlow</title>', false)
             ->assertSeeInOrder(['Carlos Souza', 'Fernanda Lima', 'Patrícia Rocha', 'Roberto Alves', 'Juliana Mendes', 'Marcos Silva'])
             ->assertSee('Vocês fazem a instalação ainda esta semana?')
             ->assertSee('09:24')

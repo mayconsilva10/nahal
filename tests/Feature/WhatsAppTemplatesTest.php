@@ -108,10 +108,10 @@ class WhatsAppTemplatesTest extends TestCase
 
     public function test_every_template_has_a_text_in_every_language_with_a_meta_language_code(): void
     {
-        foreach (config('serviceflow.whatsapp_templates') as $name => $texts) {
-            foreach (array_keys(config('serviceflow.locales')) as $locale) {
+        foreach (config('nahalflow.whatsapp_templates') as $name => $texts) {
+            foreach (array_keys(config('nahalflow.locales')) as $locale) {
                 $this->assertNotEmpty($texts[$locale] ?? null, "Template {$name} sem texto em {$locale}.");
-                $this->assertNotEmpty(config("serviceflow.whatsapp_template_languages.{$locale}"), "Sem código da Meta para {$locale}.");
+                $this->assertNotEmpty(config("nahalflow.whatsapp_template_languages.{$locale}"), "Sem código da Meta para {$locale}.");
             }
         }
     }

@@ -1,12 +1,12 @@
 /**
- * ServiceFlow — service worker.
+ * NahalFlow — service worker.
  *
  * Guarda em cache apenas arquivos estáticos (CSS, JavaScript, ícones) e a
  * página de "sem conexão". Nada de conversas, clientes ou qualquer dado:
  * páginas sempre vêm da rede e, sem rede, mostramos a página offline.
  */
 
-const CACHE_NAME = 'serviceflow-estatico-v1';
+const CACHE_NAME = 'nahalflow-estatico-v1';
 const OFFLINE_URL = '/offline';
 
 const ARQUIVOS_BASE = [

@@ -504,7 +504,7 @@ class InterviewAssistant
 
     private function interviewerInstructions(): string
     {
-        return 'Você é o assistente do ServiceFlow e está entrevistando um pequeno prestador de serviços '
+        return 'Você é o assistente do NahalFlow e está entrevistando um pequeno prestador de serviços '
             .'para aprender como ele trabalha e como deve atender os clientes dele pelo WhatsApp. '
             .'Analise a resposta à pergunta e devolva: '
             .'"status": "confirmed" quando a resposta traz a informação pedida, ou "pending" quando é vaga, demonstra dúvida ("não sei", "depois vejo"), foge do assunto ou não responde; '

@@ -60,7 +60,7 @@ class CouponGateway
         $payload = [
             'name' => $coupon['code'],
             'duration' => $coupon['duration']->value,
-            'metadata' => ['source' => 'serviceflow_admin'],
+            'metadata' => ['source' => 'nahalflow_admin'],
         ];
 
         if ($coupon['duration'] === CouponDuration::Repeating) {
@@ -101,7 +101,7 @@ class CouponGateway
             'code' => $coupon['code'],
             'max_redemptions' => $coupon['max_redemptions'],
             'expires_at' => $coupon['expires_at']?->getTimestamp(),
-            'metadata' => ['source' => 'serviceflow_admin'],
+            'metadata' => ['source' => 'nahalflow_admin'],
         ], fn (mixed $value): bool => $value !== null);
     }
 }

@@ -10,7 +10,7 @@
 
 <x-layouts::admin title="Início">
     <h1 class="text-2xl font-bold text-ink">Olá, {{ auth()->user()->name }}</h1>
-    <p class="mt-1 text-muted">Área administrativa do ServiceFlow.</p>
+    <p class="mt-1 text-muted">Área administrativa do NahalFlow.</p>
 
     <section class="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4" aria-label="Áreas">
         @foreach ($areas as $area)

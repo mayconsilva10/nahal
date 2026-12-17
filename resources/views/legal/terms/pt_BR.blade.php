@@ -1,15 +1,15 @@
-{{-- Termos de uso em português (Brasil). Ao mudar o texto, troque serviceflow.legal.version. --}}
-<p>Estes termos são as regras para usar o ServiceFlow. Ao criar a conta, você concorda com eles. Escrevemos em palavras simples; se algo não ficar claro, fale com a gente.</p>
+{{-- Termos de uso em português (Brasil). Ao mudar o texto, troque nahalflow.legal.version. --}}
+<p>Estes termos são as regras para usar o NahalFlow. Ao criar a conta, você concorda com eles. Escrevemos em palavras simples; se algo não ficar claro, fale com a gente.</p>
 
 <h2>1. Quem somos</h2>
-<p>O ServiceFlow é oferecido por <mark>[PREENCHER: razão social]</mark>, CNPJ <mark>[PREENCHER: CNPJ]</mark>, com endereço em <mark>[PREENCHER: endereço completo]</mark>. Contato: <mark>[PREENCHER: e-mail de atendimento]</mark>.</p>
+<p>O NahalFlow é oferecido por <mark>[PREENCHER: razão social]</mark>, CNPJ <mark>[PREENCHER: CNPJ]</mark>, com endereço em <mark>[PREENCHER: endereço completo]</mark>. Contato: <mark>[PREENCHER: e-mail de atendimento]</mark>.</p>
 
-<h2>2. O que é o ServiceFlow</h2>
+<h2>2. O que é o NahalFlow</h2>
 <p>Um sistema para prestadores de serviço que atende clientes pelo WhatsApp com a ajuda de um assistente de inteligência artificial, e organiza orçamentos, agenda, ordens de serviço e financeiro. O plano é único e inclui tudo.</p>
 
 <h2>3. Sua conta</h2>
 <ul>
-    <li>Você precisa ter 18 anos ou mais e usar o ServiceFlow para o seu trabalho ou a sua empresa.</li>
+    <li>Você precisa ter 18 anos ou mais e usar o NahalFlow para o seu trabalho ou a sua empresa.</li>
     <li>Os dados do cadastro devem ser verdadeiros. Guarde sua senha em segredo: o que for feito com a sua conta é responsabilidade sua.</li>
     <li>Para usar o assistente, você conecta um número do WhatsApp Business seu. Você precisa seguir as regras da Meta para esse número.</li>
 </ul>
@@ -56,7 +56,7 @@
 <ul>
     <li>falar só com pessoas que entraram em contato com você ou que aceitaram receber suas mensagens;</li>
     <li>não enviar propaganda em massa, spam, correntes ou mensagens enganosas;</li>
-    <li>não usar o ServiceFlow para nada ilegal, ofensivo, discriminatório ou que viole direitos de outras pessoas;</li>
+    <li>não usar o NahalFlow para nada ilegal, ofensivo, discriminatório ou que viole direitos de outras pessoas;</li>
     <li>seguir a Política Comercial e os Termos do WhatsApp Business da Meta.</li>
 </ul>
 <p>Se a Meta bloquear o seu número por descumprir essas regras, não temos como desbloquear. Podemos pausar ou encerrar contas que descumpram estes termos.</p>
@@ -71,7 +71,7 @@
 
 <h2>11. Disponibilidade e limites da nossa responsabilidade</h2>
 <ul>
-    <li>Trabalhamos para o ServiceFlow funcionar o tempo todo, mas pode haver paradas para manutenção ou por falhas de terceiros (Meta, Google, Stripe, internet).</li>
+    <li>Trabalhamos para o NahalFlow funcionar o tempo todo, mas pode haver paradas para manutenção ou por falhas de terceiros (Meta, Google, Stripe, internet).</li>
     <li>Não respondemos por negócios perdidos, lucros que deixaram de existir ou danos causados por respostas que você aprovou ou por uso fora destes termos.</li>
     <li>Quando a lei permitir, nossa responsabilidade fica limitada ao valor que você pagou nos últimos 3 meses.</li>
 </ul>

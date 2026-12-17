@@ -42,9 +42,9 @@ class AdminAreaTest extends TestCase
     public function test_admin_by_flag_or_by_email_list_sees_the_dashboard(): void
     {
         $byFlag = User::factory()->admin()->create();
-        $byEmail = User::factory()->create(['email' => 'dona@serviceflow.test']);
+        $byEmail = User::factory()->create(['email' => 'dona@nahalflow.test']);
 
-        $this->actingAs($byFlag)->get(route('admin.inicio'))->assertOk()->assertSee('Área administrativa do ServiceFlow.');
+        $this->actingAs($byFlag)->get(route('admin.inicio'))->assertOk()->assertSee('Área administrativa do NahalFlow.');
         $this->actingAs($byEmail)->get(route('admin.inicio'))->assertOk();
     }
 
@@ -72,9 +72,9 @@ class AdminAreaTest extends TestCase
 
     public function test_admin_signs_in_and_the_login_is_audited(): void
     {
-        $admin = User::factory()->admin()->create(['email' => 'equipe@serviceflow.test']);
+        $admin = User::factory()->admin()->create(['email' => 'equipe@nahalflow.test']);
 
-        $this->post(route('admin.entrar.enviar'), ['email' => 'EQUIPE@serviceflow.test', 'password' => 'password'])
+        $this->post(route('admin.entrar.enviar'), ['email' => 'EQUIPE@nahalflow.test', 'password' => 'password'])
             ->assertRedirect(route('admin.inicio'));
 
         $this->assertAuthenticatedAs($admin);
@@ -95,7 +95,7 @@ class AdminAreaTest extends TestCase
 
     public function test_regular_user_with_right_password_cannot_sign_in_to_the_admin(): void
     {
-        $user = User::factory()->create(['email' => 'cliente@serviceflow.test']);
+        $user = User::factory()->create(['email' => 'cliente@nahalflow.test']);
 
         $this->from(route('admin.entrar'))
             ->post(route('admin.entrar.enviar'), ['email' => $user->email, 'password' => 'password'])
@@ -108,15 +108,15 @@ class AdminAreaTest extends TestCase
 
     public function test_admin_login_is_rate_limited(): void
     {
-        RateLimiter::clear('admin|equipe@serviceflow.test|127.0.0.1');
-        User::factory()->admin()->create(['email' => 'equipe@serviceflow.test']);
+        RateLimiter::clear('admin|equipe@nahalflow.test|127.0.0.1');
+        User::factory()->admin()->create(['email' => 'equipe@nahalflow.test']);
 
         foreach (range(1, config('admin.login_max_attempts')) as $attempt) {
-            $this->post(route('admin.entrar.enviar'), ['email' => 'equipe@serviceflow.test', 'password' => 'errada'])
+            $this->post(route('admin.entrar.enviar'), ['email' => 'equipe@nahalflow.test', 'password' => 'errada'])
                 ->assertSessionHasErrors('email');
         }
 
-        $this->post(route('admin.entrar.enviar'), ['email' => 'equipe@serviceflow.test', 'password' => 'password'])
+        $this->post(route('admin.entrar.enviar'), ['email' => 'equipe@nahalflow.test', 'password' => 'password'])
             ->assertSessionHasErrors(['email' => 'Muitas tentativas. Espere 60 segundos e tente de novo.']);
 
         $this->assertGuest();

@@ -21,7 +21,7 @@ class WhatsAppSendMessage extends Command
     protected $signature = 'whatsapp:send
         {to : Número do contato com DDI, como chegou no webhook (ex.: 5511999999999)}
         {message? : Texto da mensagem (dentro da janela de 24 h)}
-        {--template= : Nome de um template aprovado (config serviceflow.whatsapp_templates), enviado no lugar do texto}
+        {--template= : Nome de um template aprovado (config nahalflow.whatsapp_templates), enviado no lugar do texto}
         {--param=* : Valores dos parâmetros do template, na ordem}';
 
     /**

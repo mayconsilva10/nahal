@@ -15,7 +15,7 @@
             @pointerdown="clearInterval(timer)"
             class="relative flex flex-1 flex-col overflow-hidden rounded-[1.75rem] bg-brand px-6 pt-8 pb-6 text-white shadow-float lg:min-h-[38rem] lg:flex-none lg:px-10 lg:pt-10"
             aria-roledescription="{{ __('carrossel') }}"
-            aria-label="{{ __('Apresentação do ServiceFlow') }}"
+            aria-label="{{ __('Apresentação do NahalFlow') }}"
         >
             {{-- Brilhos de fundo --}}
             <div class="pointer-events-none absolute -top-24 -right-24 size-72 rounded-full bg-white/5" aria-hidden="true"></div>

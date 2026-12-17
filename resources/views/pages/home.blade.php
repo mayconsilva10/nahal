@@ -229,7 +229,7 @@ new #[Title('Início')] class extends Component
 <div class="pb-4">
     {{-- Cabeçalho: logo (celular), saudação e notificações --}}
     <header class="flex items-center justify-between gap-3 pt-4 lg:pt-8">
-        <a href="{{ route('inicio') }}" class="lg:hidden" aria-label="ServiceFlow - {{ __('Início') }}">
+        <a href="{{ route('inicio') }}" class="lg:hidden" aria-label="NahalFlow - {{ __('Início') }}">
             <x-logo />
         </a>
 
