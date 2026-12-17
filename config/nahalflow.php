@@ -28,6 +28,18 @@ return [
     |
     */
 
+    /*
+    |--------------------------------------------------------------------------
+    | WhatsApp comercial da landing page
+    |--------------------------------------------------------------------------
+    |
+    | Número (só dígitos, com o DDI, ex.: 5511999998888) para quem quer conversar antes de testar. Vazio: a landing
+    | não mostra o botão "Falar no WhatsApp".
+    |
+    */
+
+    'sales_whatsapp' => env('NAHALFLOW_SALES_WHATSAPP'),
+
     'locales' => [
         'pt_BR' => 'Português',
         'es' => 'Español',

@@ -50,10 +50,25 @@ class LandingPageController extends Controller
             'prices' => $prices,
             'trialDays' => Plan::trialDays(),
             'conversationLimit' => Plan::conversationLimit(),
+            'salesWhatsappUrl' => $this->salesWhatsappUrl(),
             'alternates' => [
                 'pt_BR' => route('landing'),
                 'es' => route('landing.es'),
             ],
         ]);
+    }
+
+    /**
+     * Link do WhatsApp comercial com uma mensagem pronta no idioma da página (null quando não há número configurado).
+     */
+    private function salesWhatsappUrl(): ?string
+    {
+        $number = preg_replace('/\D/', '', (string) config('nahalflow.sales_whatsapp'));
+
+        if ($number === '') {
+            return null;
+        }
+
+        return 'https://wa.me/'.$number.'?text='.rawurlencode(__('Olá! Quero saber mais sobre o NahalFlow.'));
     }
 }

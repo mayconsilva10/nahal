@@ -54,73 +54,162 @@ document.addEventListener('alpine:init', () => {
     }));
 
     /**
-     * Conversa de WhatsApp: as mensagens chegam uma a uma e o assistente "digita" antes de responder.
-     * Repete enquanto a conversa estiver na tela.
+     * Conversa de WhatsApp que alterna entre tipos de negócio: as mensagens de um segmento chegam uma a uma (o
+     * assistente "digita" antes de responder), a conversa fica completa alguns segundos e passa para o próximo.
+     * `segments` traz, para cada segmento, quem manda cada mensagem ('client' ou 'assistant'); depois das mensagens
+     * aparece o aviso final (ex.: "Serviço marcado na agenda").
+     * Para fora da tela, com a aba escondida e pelo botão "Pausar"; com o mouse ou o foco em cima, termina a conversa
+     * mas não troca de segmento. Escolher um segmento mostra a conversa dele e espera mais antes de seguir.
+     * Com movimento reduzido, tudo fica completo e parado (os botões de segmento continuam funcionando).
      */
-    Alpine.data('landingChat', (total) => ({
-        total,
-        shown: total,
+    Alpine.data('landingSegments', (segments) => ({
+        segments,
+        current: 0,
+        shown: 0,
         typing: false,
+        reduced: false,
+        visible: false,
+        hovering: false,
+        stopped: false,
+        chosen: false,
         timer: null,
-        running: false,
 
         init() {
-            if (prefersReducedMotion()) {
+            this.reduced = prefersReducedMotion();
+
+            if (this.reduced) {
+                this.shown = this.total();
+
                 return;
             }
 
-            this.shown = 0;
+            this.stopObserving = whenVisible(
+                this.$el,
+                () => {
+                    this.visible = true;
+                    this.resume();
+                },
+                () => {
+                    this.visible = false;
+                    this.halt();
+                },
+                0.3,
+            );
 
-            whenVisible(this.$el, () => this.start(), () => this.stop());
+            this.onVisibilityChange = () => (document.hidden ? this.halt() : this.resume());
+            document.addEventListener('visibilitychange', this.onVisibilityChange);
         },
 
-        isAssistant(index) {
-            return index % 2 === 1;
+        total() {
+            return this.segments[this.current].length + 1;
         },
 
-        start() {
-            if (this.running) {
-                return;
-            }
-
-            this.running = true;
-            this.next();
+        running() {
+            return this.visible && !this.stopped && !document.hidden;
         },
 
-        stop() {
-            this.running = false;
-            this.typing = false;
+        halt() {
             clearTimeout(this.timer);
+            this.timer = null;
+            this.typing = false;
+        },
+
+        resume() {
+            if (this.reduced || !this.running() || this.timer !== null) {
+                return;
+            }
+
+            this.timer = setTimeout(() => this.next(), 600);
         },
 
         next() {
-            if (!this.running) {
+            this.timer = null;
+
+            if (!this.running()) {
                 return;
             }
 
-            if (this.shown >= this.total) {
-                this.timer = setTimeout(() => {
-                    this.shown = 0;
-                    this.next();
-                }, 5000);
+            if (this.shown >= this.total()) {
+                if (this.hovering) {
+                    this.timer = setTimeout(() => this.next(), 1000);
+
+                    return;
+                }
+
+                const hold = this.chosen ? 9000 : 4000;
+
+                this.timer = setTimeout(() => (this.hovering ? this.next() : this.show((this.current + 1) % this.segments.length)), hold);
 
                 return;
             }
 
-            if (this.isAssistant(this.shown) && !this.typing) {
+            const role = this.segments[this.current][this.shown];
+
+            if (role === 'assistant' && !this.typing) {
                 this.typing = true;
-                this.timer = setTimeout(() => this.next(), 1400);
+                this.timer = setTimeout(() => this.next(), 1300);
 
                 return;
             }
 
             this.typing = false;
             this.shown++;
-            this.timer = setTimeout(() => this.next(), this.shown === 1 ? 900 : 1200);
+            this.timer = setTimeout(() => this.next(), this.shown === 1 ? 800 : 1100);
+        },
+
+        show(index, chosen = false) {
+            this.halt();
+            this.chosen = chosen;
+            this.current = index;
+            this.shown = this.reduced || !this.running() ? this.total() : 0;
+            this.revealChip(index);
+
+            if (!this.reduced && this.running()) {
+                this.timer = setTimeout(() => this.next(), 500);
+            }
+        },
+
+        /**
+         * No celular os botões de segmento rolam de lado: mantém o botão do segmento atual à vista (sem rolar a página).
+         */
+        revealChip(index) {
+            const chip = this.$el.querySelectorAll('.segment-chip')[index];
+            const row = chip?.parentElement;
+
+            if (!row || row.scrollWidth <= row.clientWidth) {
+                return;
+            }
+
+            row.scrollTo({ left: chip.offsetLeft - row.offsetLeft - 16, behavior: this.reduced ? 'auto' : 'smooth' });
+        },
+
+        select(index) {
+            if (index === this.current && this.shown >= this.total()) {
+                return;
+            }
+
+            this.show(index, true);
+        },
+
+        hover(isHovering) {
+            this.hovering = isHovering;
+        },
+
+        toggle() {
+            this.stopped = !this.stopped;
+
+            if (this.stopped) {
+                this.halt();
+                this.shown = this.total();
+            } else {
+                this.resume();
+            }
         },
 
         destroy() {
-            this.stop();
+            this.halt();
+            this.stopObserving?.();
+            document.removeEventListener('visibilitychange', this.onVisibilityChange);
         },
     }));
 
