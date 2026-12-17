@@ -4,6 +4,22 @@ return [
 
     /*
     |--------------------------------------------------------------------------
+    | Domínios do site e do aplicativo
+    |--------------------------------------------------------------------------
+    |
+    | Com os dois preenchidos (servidor), a landing, as páginas legais e o sitemap ficam no domínio do site e o
+    | aplicativo (entrada, painel, admin e webhooks) no do painel. Use `SESSION_DOMAIN=.<domínio>` para a sessão valer
+    | nos dois. Vazios (máquina local e testes), tudo responde no mesmo endereço.
+    |
+    */
+
+    'domains' => [
+        'landing' => env('LANDING_DOMAIN'),
+        'app' => env('APP_DOMAIN'),
+    ],
+
+    /*
+    |--------------------------------------------------------------------------
     | Idiomas da interface
     |--------------------------------------------------------------------------
     |

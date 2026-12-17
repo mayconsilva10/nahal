@@ -33,4 +33,12 @@ class SitemapController extends Controller
 
         return response(implode("\n", $lines)."\n")->header('Content-Type', 'text/plain; charset=UTF-8');
     }
+
+    /**
+     * `robots.txt` do domínio do painel (quando separado do site): nada ali deve aparecer nos buscadores.
+     */
+    public function robotsForApp(): Response
+    {
+        return response("User-agent: *\nDisallow: /\n")->header('Content-Type', 'text/plain; charset=UTF-8');
+    }
 }
